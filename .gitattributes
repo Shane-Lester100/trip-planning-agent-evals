@@ -1,0 +1,3 @@
+# The prompt templates are kept byte for byte as they ran (tests/test_prompts.py checks their hashes),
+# so check them out with LF line endings on every platform.
+src/tripagent/prompts/*.md text eol=lf
